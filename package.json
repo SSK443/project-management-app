@@ -1,0 +1,21 @@
+{
+  "name": "project-management-app",
+  "version": "1.0.0",
+  "description": "A project management platform for developers",
+  "keywords": [
+    "express",
+    "backEnd",
+    "restApi",
+    "mongoose"
+  ],
+  "license": "ISC",
+  "author": "ssk",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "dev": "node index.ts"
+  },
+  "devDependencies": {
+    "prettier": "3.8.1"
+  }
+}
